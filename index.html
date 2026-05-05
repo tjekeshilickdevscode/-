@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Name Redirect</title>
+</head>
+<body>
+
+    <h2>Enter Your Name</h2>
+
+    <input type="text" id="nameInput" placeholder="Type your name">
+    <button onclick="goWebsite()">Submit</button>
+
+    <script>
+        function goWebsite() {
+            let name = document.getElementById("nameInput").value;
+
+            if(name !== ""){
+                window.location.href = "https://sendthesong.xyz/details/69fa487a2d92a32a0f135d9f";
+            } else {
+                alert("Please enter your name!");
+            }
+        }
+    </script>
+
+</body>
+</html>
